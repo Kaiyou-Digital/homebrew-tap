@@ -1,6 +1,6 @@
 cask "remarka" do
-  version "0.6.0"
-  sha256 "eee21a650b5337114948b8f1ade5a50aa343fa6aae13ee4dafab653b3756308c"
+  version "0.6.1"
+  sha256 "891fc4d5230d1b496e850eff14d31f23d8ac6d4811f4334732a081f655d053be"
 
   url "https://releases.kaiyou.digital/remarka-#{version}.dmg"
   name "Remarka"
